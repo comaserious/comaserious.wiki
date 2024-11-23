@@ -14,7 +14,3 @@ Welcome to the comaserious wiki!
 - [Agent 기억 구현]()
 - [retrieving]()
 </details>
-
-
----
-> 💡 이 Wiki는 지속적으로 업데이트되며, 새로운 프로젝트와 구현 사례가 추가될 예정입니다.
