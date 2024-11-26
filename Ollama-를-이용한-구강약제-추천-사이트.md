@@ -37,3 +37,23 @@ FROM <Model_file>
 
 # langserve 를 통해서 ollama 를 실제로 사이트에 구현하고 대화를 생성해보자
 
+langserve 는 생성한 llm 을 테스트하는데 사용하면 매우 좋을 것 같다.
+
+우선 fastapi 로 서버를 생성하고 RedirectResponse 를 통해서 웹사이트를 prompt/playground 로 리다이렉트합니다.
+
+```
+from fastapi.responses import RedirectResponse
+
+@app.get("/")
+async def redirect_root_to_docs():
+    return RedirectResponse("/prompt/playground")
+```
+
+langserve 의 add_routes 를 이용하여 사이트가 어떻게 구동하는지 정의합니다.
+
+```
+from langserve import add_routes
+```
+
+
+
