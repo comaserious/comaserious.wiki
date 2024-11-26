@@ -24,7 +24,7 @@ OpenAI 로 게임 캐릭터들이 스스로 사고 하고 움직이고 계획하
 
 # AI-Village 구성요소
 
-<img src="https://github.com/comaserious/comaserious/blob/d620edf4638d84de250f7115e4273c71aa26588a/assests/%EC%9D%B4%ED%98%B8%EC%A4%80%20%EC%9D%B4%EB%A0%A5%EC%84%9C%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf">
+<img src="https://github.com/comaserious/comaserious/blob/143bb5ad0facc542b1b8e0458e88337b875d5ff7/assests/%EC%9D%B4%ED%98%B8%EC%A4%80%20%EC%9D%B4%EB%A0%A5%EC%84%9C%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.png"/>
 
 <br>
 
