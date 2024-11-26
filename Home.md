@@ -9,7 +9,7 @@ Welcome to the comaserious wiki!
 
 <details>
 <summary>Spring & Spring Boot</summary>
-
+https://github.com/comaserious/comaserious/wiki/AI%E2%80%90Village
 - [가상공간 구현]()
 - [Agent 기억 구현]()
 - [retrieving]()
