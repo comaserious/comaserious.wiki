@@ -24,6 +24,9 @@ OpenAI 로 게임 캐릭터들이 스스로 사고 하고 움직이고 계획하
 
 # AI-Village 구성요소
 
+<iframe src="https://drive.google.com/file/d/1JUWrbdOa4-sA7gDfmSWC-HFBY65C9H2G/preview" width="640" height="480"></iframe>
+
+<br>
 
  1. 에이전트가 하루 일과에 따라 가상 공간을 움직여야합니다.
  2. 이동중 에이전트가 다른 에이전트와 만나게 되면 대화 이벤트를 생성해야합니다.
